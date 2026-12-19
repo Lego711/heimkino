@@ -175,14 +175,16 @@
     "poster": "assets/posters/ed22942937e5bbfa0ff551ed3150d10d.jpg"
   },
   {
-    "id": "432355cc0fea07e0f95d19178702a382",
+    "id": "745bc4ec9125fcf39702c72cf129a5ca",
     "title": "2010-Vincent_will_Meer",
-    "year": null,
-    "genres": [],
-    "director": "",
+    "year": 2010,
+    "genres": [
+      "Drama"
+    ],
+    "director": "Ralf Huettner",
     "runtime": 45,
-    "overview": "",
-    "poster": "assets/posters/432355cc0fea07e0f95d19178702a382.jpg"
+    "overview": "Vincent leidet am Tourette-Syndrom. Als seine Mutter stirbt, verfrachtet sein Vater ihn ins Heim. Er hat keine Verbindung zu Vincent, für ihn ist er ein Versager, der Schuld am Tod der Mutter trägt. In der Einrichtung lernt der junge Mann die magersüchtige Marie und den zwangsgestörten Alexander kennen. Als Vincent und Marie beschließen, mit dem Auto der Direktorin nach Italien zu fahren, schließt Alexander sich an. Vincent will zum Meer, die Asche seiner Mutter verstreuen...",
+    "poster": "assets/posters/745bc4ec9125fcf39702c72cf129a5ca.jpg"
   },
   {
     "id": "739ce749f4f47fae3c3ada588b74cb18",
@@ -27807,18 +27809,6 @@
     "runtime": 6,
     "overview": "Der junge Vincent ist nicht so wie andere Jungs, denn er begeistert sich ausschließlich für sein Idol Vincent Price und die düsteren Horrorwelten, die er verkörpert. Seine vielen Phantasien und makabren Tagträume verärgern seine Mutter, bis Vincent von den dunklen Phantasien übermannt wird.",
     "poster": "assets/posters/0fa65ffa065bbbae8db4e219d9fdbbf7.jpg"
-  },
-  {
-    "id": "e8be219b2055719736104751f66aa275",
-    "title": "Vincent will Meer",
-    "year": 2010,
-    "genres": [
-      "Drama"
-    ],
-    "director": "Ralf Huettner",
-    "runtime": 45,
-    "overview": "Vincent leidet am Tourette-Syndrom. Als seine Mutter stirbt, verfrachtet sein Vater ihn ins Heim. Er hat keine Verbindung zu Vincent, für ihn ist er ein Versager, der Schuld am Tod der Mutter trägt. In der Einrichtung lernt der junge Mann die magersüchtige Marie und den zwangsgestörten Alexander kennen. Als Vincent und Marie beschließen, mit dem Auto der Direktorin nach Italien zu fahren, schließt Alexander sich an. Vincent will zum Meer, die Asche seiner Mutter verstreuen...",
-    "poster": "assets/posters/e8be219b2055719736104751f66aa275.jpg"
   },
   {
     "id": "713c577250f20b499b7297a4c1b32182",
