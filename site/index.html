@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="LICHTSPIELHAUS – Filmkunst, Kino und Kultur. Ein privates, fiktives Kinoprojekt.">
+  <meta name="theme-color" content="#100b09"><title>LICHTSPIELHAUS · Filmkunst · Kino · Kultur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="#start" aria-label="Lichtspielhaus Startseite"><img src="assets/img/logo.svg" alt=""><span><b>LICHTSPIELHAUS</b><small>FILMKUNST · KINO · KULTUR</small></span></a>
+<nav id="nav"><a class="active" href="#start">Startseite</a><a href="#programm">Kinoprogramm</a><a href="#archiv">Filmarchiv</a><a href="#specials">Specials</a><a href="#ueber">Über uns</a><a href="#besuch">Besuch</a></nav><span class="since">SEIT 1958</span><button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen">☰</button></header>
+<main>
+<section class="hero" id="start"><div class="hero-shade"></div><div class="hero-content"><span class="eyebrow">EIN PRIVATER ORT FÜR GROSSE GESCHICHTEN</span><h1>Willkommen im<br><em>LICHTSPIELHAUS</em></h1><p>Ein guter Film bleibt. Ein guter Abend auch.</p><div class="ornament">—　✺　—</div><a class="gold-button" href="#programm">Unser Kinoprogramm <span>→</span></a></div><div class="heritage-seal"><span>SEIT</span><b>1958</b><span>✦</span></div></section>
+<section class="home-grid section-wrap">
+  <section class="feature-panel" id="programm"><div class="section-heading"><span>▣</span><h2>Das aktuelle Programm</h2></div><div id="featuredFilm" class="featured-film"><div class="empty-state">Das nächste Filmprogramm wird hier bekanntgegeben.</div></div></section>
+  <section class="highlights"><div class="section-heading"><span>✦</span><h2>Aus dem Filmarchiv</h2></div><div id="highlightList" class="highlight-list"><p class="muted">Die Filmhighlights erscheinen, sobald der Katalog synchronisiert wurde.</p></div><a class="text-link" href="#archiv">Zum gesamten Filmarchiv →</a></section>
+  <aside class="about-card" id="ueber"><div class="mini-building">⌂</div><h2>Das Lichtspielhaus</h2><p>Seit 1958 ein Ort für große Geschichten, besondere Begegnungen und unvergessliche Filmabende. Mit Liebe zum Kino und einem Sinn für das Besondere.</p><a class="gold-button outline" href="#besuch">Unser Haus entdecken →</a><div class="opening"><h3>Spielzeiten</h3><p><span>Mi. & Fr.</span> 19:00 Uhr <small>(Beginn 19:30 Uhr)</small></p><p><span>Samstag</span> 18:30 Uhr <small>(Beginn 19:00 Uhr)</small></p><p><span>Sonntag</span> 16:00 Uhr <small>(Beginn 16:30 Uhr)</small></p></div><em>Film erleben. Gemeinsam.</em></aside>
+</section>
+<section class="archive-section section-wrap" id="archiv"><div class="section-heading"><span>▤</span><h2>Das Filmarchiv</h2></div><p class="section-intro">Eine kleine Sammlung großer Geschichten. Stöbere durch unseren gesamten Filmbestand.</p><div class="filters"><input id="searchInput" type="search" placeholder="Film oder Regie suchen …" aria-label="Film suchen"><select id="genreFilter" aria-label="Genre filtern"><option value="">Alle Genres</option></select><select id="sortSelect" aria-label="Sortierung"><option value="title">Titel A–Z</option><option value="year-desc">Neueste zuerst</option><option value="year-asc">Älteste zuerst</option></select></div><div id="movieGrid" class="movie-grid"><div class="empty-state">Der Filmkatalog wird geladen …</div></div><p id="archiveCount" class="archive-count"></p></section>
+<section class="specials-section" id="specials"><div class="section-wrap specials-inner"><span class="eyebrow">BESONDERE ABENDE</span><h2>Mehr als nur ein Film.</h2><p>Filmreihen, kleine Retrospektiven und ausgewählte Themenabende – mit Liebe kuratiert.</p><div id="specialList" class="special-list"><p class="muted">Neue Specials werden hier angekündigt.</p></div></div></section>
+<section class="visit-section section-wrap" id="besuch"><div><div class="section-heading"><span>⌖</span><h2>Ein Abend im Lichtspielhaus</h2></div><p>Einlass in entspannter Atmosphäre, freie Platzwahl und Zeit für gute Gespräche vor und nach dem Film.</p><ul class="house-rules"><li>Bitte einige Minuten vor Vorstellungsbeginn eintreffen.</li><li>Mobiltelefone während des Films lautlos stellen.</li><li>Gespräche gern vor und nach der Vorstellung.</li><li>Gute Gesellschaft ist ausdrücklich erwünscht.</li></ul></div><div class="venue-card"><span class="eyebrow">UNSER HAUS</span><h3>LICHTSPIELHAUS</h3><p>Rosenstraße 17<br>71634 Lichtstadt</p><div class="venue-line"></div><p><b>Saal 1 · Der große Saal</b><br>24 Plätze</p><p><b>Saal 2 · Das Studio</b><br>8 Plätze</p></div></section>
+</main>
+<footer><div class="footer-brand">LICHTSPIELHAUS <span>· FILMKUNST · KINO · KULTUR</span></div><p>Rosenstraße 17, 71634 Lichtstadt <span>│</span> Ein privates Kinoprojekt</p><small>Hinweis: Das LICHTSPIELHAUS ist ein fiktives privates Kinoprojekt. Adresse, Geschichte und Spielzeiten sind erfunden. Keine öffentlichen Vorführungen oder Ticketverkäufe.</small></footer>
+<dialog id="movieDialog"><button class="dialog-close" id="dialogClose" aria-label="Schließen">×</button><div id="dialogContent"></div></dialog>
+<script src="assets/js/app.js"></script>
+</body></html>
