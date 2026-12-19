@@ -46,10 +46,10 @@
     "title": "100% Wolf",
     "year": 2020,
     "genres": [
+      "Abenteuer",
       "Animation",
       "Familie",
-      "Fantasy",
-      "Abenteuer"
+      "Fantasy"
     ],
     "director": "Alexs Stadermann",
     "runtime": 96,
@@ -5283,7 +5283,7 @@
     "year": 2018,
     "genres": [
       "Abenteuer",
-      "Science Fiction",
+      "Science-Fiction",
       "Familie",
       "Fantasy"
     ],
@@ -8955,7 +8955,7 @@
     "year": 2021,
     "genres": [
       "Drama",
-      "Historie",
+      "Geschichte",
       "Komödie"
     ],
     "director": "Will Sharpe",
@@ -10134,8 +10134,8 @@
     "title": "Ein Zwilling kommt selten allein",
     "year": 1998,
     "genres": [
-      "Komödie",
       "Familie",
+      "Komödie",
       "Liebesfilm"
     ],
     "director": "Nancy Meyers",
@@ -26326,9 +26326,9 @@
     "title": "The Wolf of Wall Street",
     "year": 2013,
     "genres": [
-      "Krimi",
       "Drama",
-      "Komödie"
+      "Komödie",
+      "Krimi"
     ],
     "director": "Martin Scorsese",
     "runtime": 180,
@@ -29072,13 +29072,13 @@
     "title": "Zoomania 2",
     "year": 2025,
     "genres": [
-      "Animation",
-      "Komödie",
       "Abenteuer",
+      "Animation",
       "Familie",
+      "Komödie",
       "Mystery"
     ],
-    "director": "Jared Bush, Byron Howard",
+    "director": "Byron Howard, Jared Bush",
     "runtime": 106,
     "overview": "In Walt Disney Animation Studios' ZOOMANIA 2 geraten die tierischen Detektive Judy Hopps und Nick Wilde auf die rätselhafte Spur eines geheimnisvollen Reptils, das in Zoomania auftaucht und die Metropole völlig auf den Kopf stellt: Gary De'Snake! Um den Fall zu lösen, müssen die beiden Undercover in völlig unbekannte Stadtteile vordringen – und dabei wird ihre wachsende Partnerschaft auf eine harte Probe stellt.",
     "poster": "assets/posters/9b516b05e5fa8727a7bd58910ebe8855.jpg"
