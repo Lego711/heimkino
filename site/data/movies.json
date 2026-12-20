@@ -19652,7 +19652,7 @@
       "Komödie",
       "Krimi"
     ],
-    "director": "Frank Castorf, Detlev Buck",
+    "director": "Detlev Buck, Frank Castorf",
     "runtime": 94,
     "overview": "Der Gefängnisdirektor Dr. Fazetti testet in seiner Haftanstalt ein neues Resozialisierungsprojekt. Unter weiblicher Aufsicht dürfen zwei Häftlinge, Hammer-Gerd und Steinbock, für eine Woche dem Gefängnis den Rücken kehren. Während sich der eine in seine Gastgeberin verliebt, findet der andere seine Allerliebste auf dem freien Markt. Nach einigen Abenteuern und Komplikationen kehren sie zurück ins Gefängnis und können von einem nicht allzu fernen Happy-End träumen.",
     "poster": "assets/posters/862e4917baba05bfe0458d56ff5c403d.jpg"
@@ -19692,9 +19692,9 @@
     "year": 2014,
     "genres": [
       "Abenteuer",
-      "Komödie",
+      "Familie",
       "Fantasy",
-      "Familie"
+      "Komödie"
     ],
     "director": "Shawn Levy",
     "runtime": 98,
@@ -19707,10 +19707,10 @@
     "year": 2009,
     "genres": [
       "Abenteuer",
-      "Fantasy",
       "Action",
-      "Komödie",
-      "Familie"
+      "Familie",
+      "Fantasy",
+      "Komödie"
     ],
     "director": "Shawn Levy",
     "runtime": 100,
@@ -19959,10 +19959,10 @@
     "title": "Number 23",
     "year": 2007,
     "genres": [
-      "Thriller",
       "Drama",
+      "Krimi",
       "Mystery",
-      "Krimi"
+      "Thriller"
     ],
     "director": "Joel Schumacher",
     "runtime": 97,
@@ -21995,11 +21995,11 @@
     "title": "Raus aus dem Teich",
     "year": 2023,
     "genres": [
-      "Animation",
-      "Action",
       "Abenteuer",
-      "Komödie",
-      "Familie"
+      "Action",
+      "Animation",
+      "Familie",
+      "Komödie"
     ],
     "director": "Benjamin Renner",
     "runtime": 83,
@@ -22129,7 +22129,7 @@
       "Komödie",
       "Drama"
     ],
-    "director": "Patrick Fischler, Warren Beatty",
+    "director": "Warren Beatty, Patrick Fischler",
     "runtime": 127,
     "overview": "Los Angeles, 1958: Die junge Provinz-Schönheitskönigin, Nachwuchsschauspielerin und fromme Baptistin Marla Mabrey zieht nach Hollywood, weil sie vom berüchtigten Milliardär Howard Hughes unter Vertrag genommen wurde. Am Flughafen wird sie von Frank Forbes abgeholt, einem religiösen Methodisten, der kurz vor der Hochzeit mit seiner Liebsten steht. Doch es kommt, wie es kommen muss und so fühlen sich Marla und Frank prompt zueinander hingezogen. Das stellt allerdings nicht nur ihre jeweiligen religiösen Überzeugungen auf die Probe, sondern bricht auch mit der wichtigsten Regel von Hughes: Angestellte dürfen nämlich in keiner Weise eine Beziehung mit einer Schauspielerin eingehen, die bei ihm unter Vertrag steht.",
     "poster": "assets/posters/90f745b3e17c2599719a08e5f3f36ec8.jpg"
@@ -22429,8 +22429,8 @@
     "title": "Road to Perdition",
     "year": 2002,
     "genres": [
-      "Krimi",
       "Drama",
+      "Krimi",
       "Thriller"
     ],
     "director": "Sam Mendes",
@@ -22693,9 +22693,9 @@
     "title": "Ruf der Macht",
     "year": 2016,
     "genres": [
-      "Thriller",
       "Drama",
-      "Mystery"
+      "Mystery",
+      "Thriller"
     ],
     "director": "Shintaro Shimosawa",
     "runtime": 101,
@@ -22899,10 +22899,10 @@
     "title": "Santa Clause - Eine schöne Bescherung",
     "year": 1994,
     "genres": [
-      "Fantasy",
       "Drama",
-      "Komödie",
-      "Familie"
+      "Familie",
+      "Fantasy",
+      "Komödie"
     ],
     "director": "John Pasquin",
     "runtime": 93,
@@ -23796,7 +23796,7 @@
       "Action",
       "Mystery"
     ],
-    "director": "Katharina Schöde",
+    "director": "Katharina Schöde, Felix Fuchssteiner",
     "runtime": 112,
     "overview": "Gwendolyn fühlt sich von Gideon verraten, denn sie muss annehmen, dass sein Liebesgeständnis nur eine Lüge war, um ihrem erbitterten Gegenspieler Graf von Saint Germain in die Hände zu spielen. Noch während die junge Zeitreisende zu ergründen versucht, ob sie Gideon nun glauben soll oder nicht, kommt es zu neuen, unfassbaren Ereignissen, die ihre Welt einmal mehr auf den Kopf stellen. Gwen und Gideon sind gezwungen, sich auf eine abenteuerliche Flucht zu begeben, die neben wilden Verfolgungsjagden auch Momente des Glücks für die junge Frau bereithält.",
     "poster": "assets/posters/ffcb734204347eccf9078886d951f838.jpg"
@@ -26689,8 +26689,8 @@
     "year": 2015,
     "genres": [
       "Animation",
-      "Komödie",
-      "Familie"
+      "Familie",
+      "Komödie"
     ],
     "director": "Spike Brandt, Tony Cervone",
     "runtime": 73,
@@ -27697,8 +27697,8 @@
     "title": "Vier Hochzeiten und ein Todesfall",
     "year": 1994,
     "genres": [
-      "Komödie",
       "Drama",
+      "Komödie",
       "Liebesfilm"
     ],
     "director": "Mike Newell",
@@ -28521,12 +28521,12 @@
     "title": "Winnie Puuh",
     "year": 2011,
     "genres": [
+      "Abenteuer",
       "Animation",
       "Familie",
-      "Komödie",
-      "Abenteuer"
+      "Komödie"
     ],
-    "director": "Don Hall",
+    "director": "Don Hall, Stephen J. Anderson",
     "runtime": 60,
     "overview": "Winnie Puuh, der gutmütige Bär aus dem Hundertmorgenwald wacht wie jeden Morgen mit knurrendem Magen auf. Auf der Suche nach Honig trifft er seinen Freund, den melancholischen Esel I-Aah, der ebenfalls auf der Suche ist – aber, wie so oft, nach seinem Schwanz. „Also, entweder ist ein Schwanz da, oder er ist nicht da“, bemerkt Winnie Puuh, „und deiner ist eben nicht... da.“ Sogleich machen sich Puuh und seine Freunde daran, I-Aah zu helfen und rufen einen Wettbewerb ins Leben, um einen schönen neuen Schwanz für den Esel zu finden.",
     "poster": "assets/posters/ec96f51fbcf24adc44161ab315d12940.jpg"
