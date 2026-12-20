@@ -63,8 +63,8 @@
     "genres": [
       "Abenteuer",
       "Animation",
-      "Komödie",
-      "Familie"
+      "Familie",
+      "Komödie"
     ],
     "director": "Wolfgang Reitherman",
     "runtime": 79,
@@ -298,9 +298,9 @@
     "title": "65",
     "year": 2023,
     "genres": [
-      "Action",
       "Abenteuer",
-      "Science Fiction"
+      "Action",
+      "Science-Fiction"
     ],
     "director": "Scott Beck",
     "runtime": 93,
@@ -7180,8 +7180,8 @@
     "title": "Die Abenteuer des Grafen Bobby",
     "year": 1961,
     "genres": [
-      "Musik",
-      "Komödie"
+      "Komödie",
+      "Musik"
     ],
     "director": "Géza von Cziffra",
     "runtime": 90,
@@ -7211,7 +7211,7 @@
       "Abenteuer",
       "Animation",
       "Komödie",
-      "Science Fiction",
+      "Science-Fiction",
       "Familie"
     ],
     "director": "Gerhard Hahn",
@@ -14222,6 +14222,19 @@
     "runtime": 104,
     "overview": "Bea macht eine schwierige Phase durch und beginnt deshalb, die imaginären Freunde aus der Kindheit anderer Menschen zu sehen – darunter etwa der energiegeladene flauschige Gigant Blue, die immer alle umsorgende und aufmunternde Schmetterlingsdame Blossom mit einem Faible fürs Ballet, das genauso tanzbegeisterte Einhorn Eini und der coole Hund Super Dog. Doch längst nicht allen geht es gut. Manchen geht es schlecht, weil deren Menschenfreunde mittlerweile erwachsen geworden sind und nichts mehr von ihnen wissen wollen. Manche von ihnen verfallen sogar dem Bösen...",
     "poster": "assets/posters/f116e7e75b0f018831681664099aa74a.jpg"
+  },
+  {
+    "id": "d09a1f91593bcd3769bd8a3244ecddc6",
+    "title": "Illuminati",
+    "year": 2009,
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
+    "director": "Ron Howard",
+    "runtime": 56,
+    "overview": "Die Gefahr lauert im Geheimen. Während in Rom die Papstwahlen Gläubige auf der ganzen Welt in Atem halten, plant der untergegangen geglaubte und einst herausragend mächtige Geheimbund „Die Illuminati“ den entscheidenden Schlag gegen seinen alten Erzfeind: die katholische Kirche. Das zumindest findet der amerikanische Wissenschaftler Robert Langdon heraus, der keine Zeit verliert und sich in Rom mit der italienischen Kollegin Vittoria Vetra verbündet. Ein Wettlauf mit der Zeit auf der Suche nach altertümlichen Symbolen und der Rettung für den Vatikan beginnt.",
+    "poster": "assets/posters/d09a1f91593bcd3769bd8a3244ecddc6.jpg"
   },
   {
     "id": "13a5237320b22e71d6a502232e676d59",
@@ -21719,6 +21732,20 @@
     "poster": "assets/posters/aa3515203870eed4b4420ecd374821e2.jpg"
   },
   {
+    "id": "5e367231df3992ac289e080145afeae9",
+    "title": "Public Enemies",
+    "year": 2009,
+    "genres": [
+      "Krimi",
+      "Historie",
+      "Drama"
+    ],
+    "director": "Michael Mann",
+    "runtime": 63,
+    "overview": "Während der Depression sorgt der Bankräuber John Dillinger in den USA für großes Aufsehen. Sein Charisma und seine dreisten Gefängnisausbrüche machen ihn zu einem Volkshelden, zumal er die Banken beraubt, die das Land erst in die Krise gestürzt haben. Doch J. Edgar Hoover, der Direktor des Bureau of Investigation, nutzt die Gunst der Stunde, um das Prestige seiner Organisation zu steigern, die später das FBI werden sollte. Und so erklärt er Dillinger zum Staatsfeind Nummer 1 und setzt mit Melvin Purvis seinen besten Mann auf den Bankräuber und seine Crew an.",
+    "poster": "assets/posters/5e367231df3992ac289e080145afeae9.jpg"
+  },
+  {
     "id": "359bbdefae8ab0471d0ee4ab3b40805e",
     "title": "Puerto Ricans in Paris",
     "year": 2015,
@@ -23138,26 +23165,6 @@
     "runtime": 99,
     "overview": "In der Zukunft ist das Terra-Forming von Planeten zu einem großen Geschäft geworden und eine der Firmen, die in diesem Geschäftsfeld tätig sind, ist das intergalaktische Konglomerat Exor. Diese Firma geht bei ihrer Arbeit äußerst skrupellos vor und als in einer der Gefangenenkolonien, die für Exor die schwere Arbeit leisten, angeblich ein Virus ausbricht, und daraufhin das Gefängnis samt der nahegelegenen Hauptstadt weggebombt werden soll, muss der Exor-Offizier Kane Sommerville auf eigene Faust seine Tochter Indi retten, die sich gerade in der Stadt befindet. Doch sein Raumschiff wird abgeschossen und so muss er sich wohl oder übel mit dem ausgebrochenen Sträfling Sy Lombrok zusammentun …",
     "poster": "assets/posters/c8c35fd7c0cf92f60be0a2f02875a96d.jpg"
-  },
-  {
-    "id": "023d3e7c05a54e3ea9e09592c257e2ea",
-    "title": "SciFi-Dune, Der Wüstenplanet 1.2000-Dune",
-    "year": 2000,
-    "genres": [],
-    "director": "",
-    "runtime": 96,
-    "overview": "t.me/NWO_Exposed",
-    "poster": "assets/posters/023d3e7c05a54e3ea9e09592c257e2ea.jpg"
-  },
-  {
-    "id": "3f43c094810c7121b337f548dbf0b131",
-    "title": "SciFi-Dune, Der Wüstenplanet 2.2000-Muad Dib",
-    "year": 2000,
-    "genres": [],
-    "director": "",
-    "runtime": 98,
-    "overview": "t.me/NWO_Exposed",
-    "poster": "assets/posters/3f43c094810c7121b337f548dbf0b131.jpg"
   },
   {
     "id": "fabc9ddb2be4eb029eb2352e1cd12045",
@@ -26993,26 +27000,6 @@
     "poster": "assets/posters/f40d9d050a4f8cc1d823a21c08663d42.jpg"
   },
   {
-    "id": "1c44253c799b8866026b791d1033ce50",
-    "title": "trg-public_a",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": 63,
-    "overview": "",
-    "poster": "assets/posters/1c44253c799b8866026b791d1033ce50.jpg"
-  },
-  {
-    "id": "5ab8682c64516de0354cf2ae56c7e879",
-    "title": "trg-public_b",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": 77,
-    "overview": "",
-    "poster": "assets/posters/5ab8682c64516de0354cf2ae56c7e879.jpg"
-  },
-  {
     "id": "e3d74d548f27141c2e700e935c597516",
     "title": "Triff die Elisabeths!",
     "year": 2009,
@@ -27525,26 +27512,6 @@
     "poster": "assets/posters/5ee7313580ccbf4f60127c59a99803ca.jpg"
   },
   {
-    "id": "deddd7c9f81b39765e2265e819e14119",
-    "title": "vcf-illuminati-a",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": 56,
-    "overview": "",
-    "poster": "assets/posters/deddd7c9f81b39765e2265e819e14119.jpg"
-  },
-  {
-    "id": "584fce8665b15ba3d7ffcde5b8e44352",
-    "title": "vcf-illuminati-b",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": 77,
-    "overview": "",
-    "poster": "assets/posters/584fce8665b15ba3d7ffcde5b8e44352.jpg"
-  },
-  {
     "id": "06309ad52ee6a3f0af4907af174fa207",
     "title": "Venom: Let There Be Carnage",
     "year": 2021,
@@ -27711,16 +27678,6 @@
     "runtime": 139,
     "overview": "Mitten in der Nacht lernt die junge Spanierin Victoria vor einem Club in Berlin die vier Freunde Sonne, Boxer, Blinker und Fuß kennen. Schnell kommen sich die Frau aus Madrid und der draufgängerische Sonne näher. Doch für die Jungs fängt die Nacht gerade erst an. Um eine Schuld bei Gangster Andi begleichen zu können, sehen sich die Vier gezwungen, eine krumme Sache durchzuziehen. Als einer aus der Gruppe schließlich unerwartet ausfällt, soll ausgerechnet Victoria als Fahrerin bei der heiklen Unternehmung einspringen. Was für sie zunächst wie ein spannendes Abenteurer klingt, entwickelt sich rasch zum Albtraum, denn der geplante Coup geht gründlich schief und das junge Glück von Victoria und Sonne wird knallhart auf die Probe gestellt...",
     "poster": "assets/posters/1b6a2c321b3191a12be84d0db855e1a2.jpg"
-  },
-  {
-    "id": "6fc8b41c2b6ceeeeeed3306d7e504933",
-    "title": "video_2026-01-22_18-16-37",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": 92,
-    "overview": "",
-    "poster": "assets/posters/6fc8b41c2b6ceeeeeed3306d7e504933.jpg"
   },
   {
     "id": "feedadc8a2e59d36841536687b1777c4",
