@@ -1672,9 +1672,9 @@
     "title": "Asterix bei den Briten",
     "year": 1986,
     "genres": [
-      "Familie",
-      "Animation",
       "Abenteuer",
+      "Animation",
+      "Familie",
       "Komödie"
     ],
     "director": "Pino Van Lamsweerde",
@@ -1702,9 +1702,9 @@
     "title": "Asterix der Gallier",
     "year": 1967,
     "genres": [
-      "Familie",
-      "Animation",
       "Abenteuer",
+      "Animation",
+      "Familie",
       "Komödie"
     ],
     "director": "Ray Goossens",
@@ -7663,12 +7663,12 @@
     "title": "Die Gangster Gang",
     "year": 2022,
     "genres": [
-      "Animation",
-      "Komödie",
+      "Abenteuer",
       "Action",
+      "Animation",
       "Familie",
-      "Krimi",
-      "Abenteuer"
+      "Komödie",
+      "Krimi"
     ],
     "director": "Pierre Perifel",
     "runtime": 100,
@@ -9754,7 +9754,7 @@
     "title": "E.T. - Der Ausserirdische",
     "year": 1982,
     "genres": [
-      "Science Fiction",
+      "Science-Fiction",
       "Abenteuer",
       "Familie",
       "Fantasy"
@@ -10987,10 +10987,10 @@
     "title": "Fantomas bedroht die Welt",
     "year": 1967,
     "genres": [
-      "Komödie",
-      "Krimi",
       "Abenteuer",
-      "Fantasy"
+      "Fantasy",
+      "Komödie",
+      "Krimi"
     ],
     "director": "André Hunebelle",
     "runtime": 97,
@@ -12067,12 +12067,12 @@
     "title": "Garfield 2 - Faulheit verpflichtet!",
     "year": 2006,
     "genres": [
-      "Komödie",
-      "Familie",
       "Abenteuer",
       "Animation",
       "Drama",
-      "Fantasy"
+      "Familie",
+      "Fantasy",
+      "Komödie"
     ],
     "director": "Tim Hill",
     "runtime": 82,
@@ -12358,10 +12358,10 @@
     "title": "Ghostbusters: Legacy",
     "year": 2021,
     "genres": [
+      "Abenteuer",
       "Fantasy",
       "Komödie",
-      "Abenteuer",
-      "Science Fiction"
+      "Science-Fiction"
     ],
     "director": "Jason Reitman",
     "runtime": 124,
@@ -12530,8 +12530,8 @@
     "title": "Grand Budapest Hotel",
     "year": 2014,
     "genres": [
-      "Komödie",
-      "Drama"
+      "Drama",
+      "Komödie"
     ],
     "director": "Wes Anderson",
     "runtime": 100,
@@ -12556,8 +12556,8 @@
     "title": "Gregs Tagebuch - Böse Falle!",
     "year": 2017,
     "genres": [
-      "Komödie",
-      "Familie"
+      "Familie",
+      "Komödie"
     ],
     "director": "David Bowers",
     "runtime": 91,
