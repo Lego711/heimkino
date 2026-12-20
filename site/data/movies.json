@@ -2252,7 +2252,7 @@
     "genres": [
       "Drama"
     ],
-    "director": "Leïla Sy, Alix Mathurin",
+    "director": "Alix Mathurin, Leïla Sy",
     "runtime": 98,
     "overview": "Die Geschichte der Traoré-Brüder Demba, Soulaymaan und Noumouké aus der Pariser Vorstadt wird weitererzählt: Demba will nach den dramatischen Ereignissen in Teil 1 seine Rachegefühle in den Griff bekommen und endlich sein Leben ändern. Der aufstrebende Anwalt Soulaymaan ist derweil zwischen seinen Überzeugungen und seinen Ambitionen hin- und hergerissen. Parallel dazu kann sich der jüngste Bruder Noumouké den gewaltsamen Auseinandersetzungen zwischen den rivalisierenden Stadtviertel-Gangs nicht entziehen und droht immer tiefer in die Kriminalität abzurutschen. Der Verlauf der Ereignisse bringt die ungleichen Brüder wieder näher zusammen und dazu, sich gemeinsam den vor ihnen liegenden Problemen zu stellen.",
     "poster": "assets/posters/3035ac0bdabeed9d15745394664fa06a.jpg"
@@ -2264,7 +2264,7 @@
     "genres": [
       "Drama"
     ],
-    "director": "Leïla Sy, Alix Mathurin",
+    "director": "Alix Mathurin, Leïla Sy",
     "runtime": 112,
     "overview": "Noch immer trauernd, stellen sich die Traoré-Brüder den Konsequenzen ihrer Verbrechen und erhalten eine letzte Chance, einen neuen Weg einzuschlagen.",
     "poster": "assets/posters/dfceec420caf92209b82e46baedd360f.jpg"
@@ -2328,9 +2328,9 @@
     "year": 2017,
     "genres": [
       "Action",
-      "Krimi",
+      "Drama",
       "Komödie",
-      "Drama"
+      "Krimi"
     ],
     "director": "Doug Liman",
     "runtime": 115,
@@ -2882,9 +2882,9 @@
     "title": "Bill & Ted retten das Universum",
     "year": 2020,
     "genres": [
+      "Abenteuer",
       "Komödie",
-      "Science Fiction",
-      "Abenteuer"
+      "Science-Fiction"
     ],
     "director": "Dean Parisot",
     "runtime": 92,
@@ -10024,8 +10024,8 @@
     "title": "Ein Hund namens Beethoven",
     "year": 1992,
     "genres": [
-      "Komödie",
-      "Familie"
+      "Familie",
+      "Komödie"
     ],
     "director": "Brian Levant",
     "runtime": 83,
@@ -16236,8 +16236,8 @@
     "title": "Kick It Like Beckham",
     "year": 2002,
     "genres": [
-      "Komödie",
       "Drama",
+      "Komödie",
       "Romantik"
     ],
     "director": "Gurinder Chadha",
@@ -16605,9 +16605,9 @@
     "title": "Kung Fu Panda - Die Geheimnisse der furiosen Fünf",
     "year": 2008,
     "genres": [
+      "Action",
       "Animation",
-      "Familie",
-      "Action"
+      "Familie"
     ],
     "director": "Raman Hui",
     "runtime": 24,
