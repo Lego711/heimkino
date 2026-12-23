@@ -18831,13 +18831,18 @@
   },
   {
     "id": "0b7e042f69fa8c42aac295a3acf7b4f6",
-    "title": "Micky - Allein zu Haus (2026)",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "title": "Micky – Allein zu Haus",
+    "year": 2026,
+    "genres": [
+      "Animation",
+      "Familie",
+      "Fernsehfilm",
+      "Komödie"
+    ],
+    "director": "Shane Prigmore",
+    "runtime": 27,
+    "overview": "Als die Freunde versehentlich Micky und Pluto an Weihnachten allein zu Hause zurücklassen, müssen die beiden ihr Weihnachtsessen vor zwei pelzigen Dieben beschützen. Unterdessen beeilen sich Minnie, Donald, Daisy und Goofy, rechtzeitig zum Fest zurückzukommen.",
+    "poster": "assets/posters/0b7e042f69fa8c42aac295a3acf7b4f6.jpg"
   },
   {
     "id": "70aac5c83e522e64be74872d54b2f1a4",
