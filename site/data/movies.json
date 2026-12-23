@@ -4607,13 +4607,16 @@
   },
   {
     "id": "b83f70efc1353e73cc1c18c61ff6b324",
-    "title": "Cry-Baby (1990)",
+    "title": "Cry-Baby",
     "year": 1990,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "genres": [
+      "Komödie",
+      "Romantik"
+    ],
+    "director": "John Waters",
+    "runtime": 85,
+    "overview": "Allison, Töchterchen aus gutem Hause und somit ein Mitglied der \"Squares\", verliert ihr Herz an den hübschen Wade \"Cry Baby\" Walker von den \"Drapes\". Den Teenie-Rocker und Herzensbrecher hat es genauso erwischt. Bei einem seiner Auftritte im Drapes-Treffpunkt \"Turkey Point\" steigt Allison sogar zu ihm auf die Bühne. Die Squares unter Führung von Allisons eifersüchtigem Freund Baldwin stürmen den Laden und zetteln eine Saalschlacht an, die für Cry Baby mit der Verhaftung endet. Mit Hilfe Allisons Großmutter und des Richters, der ihn veruteilte, bekommt Cry Baby die Chance Baldwin endgültig in seine Schranken zu verweisen und ist danach wieder mit Allison vereint.",
+    "poster": "assets/posters/b83f70efc1353e73cc1c18c61ff6b324.jpg"
   },
   {
     "id": "77bd148ace0dbf3d32dc87dd585ddd58",
@@ -5891,6 +5894,20 @@
     "runtime": 73,
     "overview": "Zwei Elfjährige prügeln sich auf einem Spielplatz, einem der beiden Jungen werden dabei Zähne ausgeschlagen. Die Eltern des 'Opfers', Penelope und Michael haben die Eltern des 'Übeltäters', Nancy und Alan eingeladen, um den Vorfall wie vernünftige Menschen zu klären. Was als friedlicher Austausch über Zivilisation, Gewalt und die Grenzen der Verantwortlichkeit beginnt, entwickelt sich schon bald zu einem Streit voller Widersprüche und grotesker Vorurteile. Und schließlich platzt die dünne Haut der bürgerlichen Kultiviertheit auf: Vier Erwachsene geraten aus der Fassung. Brutal und rücksichtslos werden Grenzen überschritten, provoziert und schließlich deutlich, dass sie alle hinter ihrer zivilisierten Maske einen 'Gott des Gemetzels' anbeten. Auf dem Schlachtfeld dieser Tragigkomödie versinkt am Ende nicht nur ein Handy in der Tulpenvase…",
     "poster": "assets/posters/cb012195d0cfba13f7a230fc0805cddd.jpg"
+  },
+  {
+    "id": "291c7b19add048fa5948eaccdd7dee2a",
+    "title": "Der Grinch",
+    "year": 2000,
+    "genres": [
+      "Familie",
+      "Komödie",
+      "Fantasy"
+    ],
+    "director": "Ron Howard",
+    "runtime": 105,
+    "overview": "Der Grinch ist eine grüne Kreatur, ganz und gar erfüllt vom Hass auf Weihnachten. Schlechte Kindheitserfahrungen haben dazu geführt, dass er den Kindern von Whoville jedes Jahr aufs neue Weihnachten verderben will. Er kommt dann aus seiner Höhle und klaut alle Geschenke. Die kleine Cindy Lou Who erkennt, dass der Grinch in Wahrheit ein ziemlich trauriges Wesen ist und versucht, ihm zu helfen. Kann sie ihn davon überzeugen, Weihnachten mitzufeiern, oder vermiest der Griesgram auch dieses Jahr wieder die Festtage?",
+    "poster": "assets/posters/291c7b19add048fa5948eaccdd7dee2a.jpg"
   },
   {
     "id": "c75874e6b02ee95739390445caf7e832",
@@ -12119,13 +12136,15 @@
   },
   {
     "id": "b2306c681632578b485466fb499cad1a",
-    "title": "Geld sofort (1961)",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "title": "Geld sofort",
+    "year": 1961,
+    "genres": [
+      "Komödie"
+    ],
+    "director": "J.A. Hübler-Kahla",
+    "runtime": 37,
+    "overview": "Der bisher völlig unbekannte, 37 Minuten lange Film zeigt einen Heinz Erhardt in Hochform. Der Hauptdarsteller, Vogelsand-Vertreter Zatke, reiht sich neben große Figuren wie Willi Winzig ein, den gutwilligen Finanzbeamten, der sich regelmäßig in den Mehrdeutigkeiten seiner Sprache verheddert.",
+    "poster": "assets/posters/b2306c681632578b485466fb499cad1a.jpg"
   },
   {
     "id": "5c3c245ea32e4a4f3aa357ef1d863552",
@@ -18812,13 +18831,17 @@
   },
   {
     "id": "70aac5c83e522e64be74872d54b2f1a4",
-    "title": "Mickys der Prinz und der Bettelknabe (1990)",
+    "title": "Mickys der Prinz und der Bettelknabe",
     "year": 1990,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "genres": [
+      "Animation",
+      "Komödie",
+      "Familie"
+    ],
+    "director": "George Scribner",
+    "runtime": 24,
+    "overview": "Mitte des 16. Jahrhunderts in England: Der zehnjährige Thronfolger Prinz Edward begegnet zufällig einem gleichaltrigen Bettlerjungen, der ihm bis aufs Haar gleicht. Spontan überredet er den Bettlerjungen, für einige Zeit die Rollen zu tauschen. Aber dann stirbt Edwards Vater – und aus dem Spaß wird plötzlich ernst",
+    "poster": "assets/posters/70aac5c83e522e64be74872d54b2f1a4.jpg"
   },
   {
     "id": "8608c7fb4edf774f94c73d349e641eae",
@@ -19582,13 +19605,17 @@
   },
   {
     "id": "f6674f87e80b467bd158570abb23d22a",
-    "title": "Muppets Haunted Mansion (2021)",
+    "title": "Muppets Haunted Mansion",
     "year": 2021,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "genres": [
+      "Komödie",
+      "Familie",
+      "Fernsehfilm"
+    ],
+    "director": "Kirk R. Thatcher",
+    "runtime": 50,
+    "overview": "An Halloween verbringt Gonzo eine Nacht in einem verfluchten Herrenhaus und muss bald feststellen, dass er vielleicht doch nicht so mutig ist, wie er zu Anfang noch gedacht hat. Als Kermit der Frosch, Miss Piggy und der Rest der legendären Puppen-Gang ebenfalls in das Spukhaus einkehren, werden auch sie die ein oder andere gruselige Begegnung machen, die für sie sicherlich nicht ohne Folgen bleibt, denn schon bald stellt die Gruppe fest: In diesem Haus leben tatsächlich nur noch Geister – 999 Stück an der Zahl!",
+    "poster": "assets/posters/f6674f87e80b467bd158570abb23d22a.jpg"
   },
   {
     "id": "5b7d7a3de5678bfb900803ccbf25ed3b",
@@ -19621,13 +19648,16 @@
   },
   {
     "id": "e5624f1e89903728e5281424702e5e63",
-    "title": "Mutiny (2026) HD",
+    "title": "Mutiny",
     "year": 2026,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "director": "Jean-François Richet",
+    "runtime": 96,
+    "overview": "Special-Forces-Soldat Cole Reed arbeitet inzwischen für den milliardenschweren Industriellen Taran. Als sein Auftraggeber direkt vor seinen Augen einem Mordanschlag zum Opfer fällt, gerät Cole selbst unter Verdacht und soll für das Verbrechen verantwortlich gemacht werden. Um seinen Namen reinzuwaschen und die Hintermänner zu finden, nimmt er die Verfolgung der Täter auf. Seine Spur führt ihn an Bord eines Frachtschiffs, wo er den Verantwortlichen immer näherkommt. Dort beginnt Cole einen kompromisslosen Ein-Mann-Feldzug gegen seine Gegner und stößt dabei auf Hinweise, die weit über den Mord an Taran hinausreichen. Schon bald wird deutlich, dass hinter den Ereignissen eine internationale Verschwörung steckt. Während sich die Lage auf hoher See immer weiter zuspitzt, muss Cole nicht nur gegen zahlreiche Gegner bestehen, sondern auch die Wahrheit ans Licht bringen, bevor die Drahtzieher ihre Pläne verwirklichen können.",
+    "poster": "assets/posters/e5624f1e89903728e5281424702e5e63.jpg"
   },
   {
     "id": "f3369d733acffd42cef6c074b836c32d",
@@ -19787,8 +19817,8 @@
     "title": "Nachtzug nach Lissabon",
     "year": 2013,
     "genres": [
-      "Mystery",
       "Liebesfilm",
+      "Mystery",
       "Thriller"
     ],
     "director": "Bille August",
@@ -20354,13 +20384,18 @@
   },
   {
     "id": "d88369455b77aed76e4086a60d7d3877",
-    "title": "OSS 117 - Der Spion, der sich liebte (2006)",
+    "title": "OSS 117 - Der Spion, der sich liebte",
     "year": 2006,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "genres": [
+      "Krimi",
+      "Action",
+      "Abenteuer",
+      "Komödie"
+    ],
+    "director": "Michel Hazanavicius",
+    "runtime": 95,
+    "overview": "Ägypten 1955: Kairo ist ein Schmelztiegel, in dem Geheimagenten aus aller Herren Länder unterwegs sind. Jeder spioniert gegen jeden, jeder sabotiert jeden: Franzosen, Engländer, Sowjets, die Familie des gestürzten Königs Farouk sowie islamische Extremisten. Um wieder Ordnung in das Chaos zu bringen und eine geheime Mission zu erfüllen, entsendet der französische Präsident seine ultimative Geheimwaffe, den Stolz des Geheimdienstes, den Helden Europas, in den Hexenkessel Nordafrikas: Hubert Bonisseur de La Bath, alias OSS 117!",
+    "poster": "assets/posters/d88369455b77aed76e4086a60d7d3877.jpg"
   },
   {
     "id": "6d8b944074f120945cc292d075026312",
@@ -20391,13 +20426,15 @@
   },
   {
     "id": "17f26ed2faeea3ed5af8708ecfeb4e5d",
-    "title": "Otto - Der Außerfriesische (1989)",
+    "title": "Otto - Der Außerfriesische",
     "year": 1989,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "genres": [
+      "Komödie"
+    ],
+    "director": "Otto Waalkes, Marijan David Vajda",
+    "runtime": 93,
+    "overview": "Um zu verhindern, daß sein geliebter Leuchtturm einer Raketenbahnstrecke weichen muß, braucht Otto dringend seinen in die USA ausgewanderten Bruder Benno, dem das Bauwerk in Wirklichkeit gehört. Also macht sich Otto auf den Weg nach Miami, wo Benno Privatdetektiv geworden ist. Doch Amerika ist groß und fremd und Otto begegnet jeder Menge merkwürdiger Gestalten...",
+    "poster": "assets/posters/17f26ed2faeea3ed5af8708ecfeb4e5d.jpg"
   },
   {
     "id": "ad8a60e06db99354749ddc574acc8c73",
@@ -20413,43 +20450,51 @@
   },
   {
     "id": "3d9cb7188bad4fa00a59d4eabaf5a774",
-    "title": "Otto - Der Katastrophenfilm (2000)",
+    "title": "Otto - Der Katastrofenfilm",
     "year": 2000,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "genres": [
+      "Komödie"
+    ],
+    "director": "Edzard Onneken",
+    "runtime": 93,
+    "overview": "Aus den unendlichen Tiefebenen Ostfrieslands kommt ein Mann nach Hamburg und klopft ans Tor zur Welt. Trotz umfangreicher Sicherheitsvorkehrungen der zuständigen Katastrofenschutzstellen kann er passieren und nimmt mit einem ahnungslosen Dampfer Kurs auf Amerika, um auch diese Neue Welt zu erobern. Was er hinterläßt ist eine Schneise der Verwüstung, eine Bresche der Verwirrung, eine Milchstraße voll Musik, eine Sackgasse voller Wahnwitze und vielleicht eine Spur zu viel Wortspiele auf Kosten anderer. Doch was das Schlimmste ist: Er hat darüber auch noch einen Film gemacht!",
+    "poster": "assets/posters/3d9cb7188bad4fa00a59d4eabaf5a774.jpg"
   },
   {
     "id": "213d2526139ba5cf220df6aaddbc4228",
-    "title": "Otto - Der Liebesfilm - 1992",
+    "title": "Otto - Der Liebesfilm",
     "year": 1992,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "genres": [
+      "Komödie"
+    ],
+    "director": "Otto Waalkes",
+    "runtime": 90,
+    "overview": "Liebesgott Amor wird von Gott beim Videospielen erwischt und bekommt den Auftrag, zwei Menschen zusammenzuführen. Derweil auf der Erde macht sich Otto als Straßenmusikant zur peinlichen Nummer, als seine Gitarre kaputt geht. Beim Kauf einer neuen Saite verklemmt sich seine Hand in der Handtasche von Tina, die in der Schönheitsfarm von Dr. Bayerle arbeitet. Als sie in die U-Bahn steigt, reißt die Tasche ab, und Otto wird von Amors Pfeil getroffen. Zu Ottos Missgeschick gerät die Tasche unter eine Reinigungsmaschine. Doch die Einladung zu einem Ärztekongress bleibt heil, und er will ihr dort die Tasche zurückgeben und seine Liebe gestehen. Während er in einer Fotokabine überlegt, wie er sich verkleiden sollte, kommt Tina mit ihrem Hund vorbei. Amor nutzt die Chance zum Schuss, trifft aber ihren Hund Seppi.",
+    "poster": "assets/posters/213d2526139ba5cf220df6aaddbc4228.jpg"
   },
   {
     "id": "73a202ac3f6713413c160f19d0e51625",
-    "title": "Otto - Der Neue Film - 1987",
+    "title": "Otto - Der Neue Film",
     "year": 1987,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "genres": [
+      "Komödie"
+    ],
+    "director": "Xaver Schwarzenberger, Otto Waalkes",
+    "runtime": 85,
+    "overview": "Er ist Ostfrieslands Antwort auf Rambo und steht zwischen zwei Welten, zwei Frauen und zwei Tieren. Während er versucht, einen Hund mit Beißhemmung und eine Katze mit selbstmordabsichten zu heilen, läuft ihm der Traum seiner schlaflosen Nächte über den Weg: Gaby - schön wie eine Elfe, eiskalt wie eine Hundeschnauze.Otti balzt wie ein brünftiger Hirsch, doch Gaby denkt nur an Amboss, den Rabiator - ein echter Kerl mit Muckis aus Stahl und einem Hirn aus Schaumgummi.",
+    "poster": "assets/posters/73a202ac3f6713413c160f19d0e51625.jpg"
   },
   {
     "id": "e844d0f8740ed33b1a313abb3d8a45a1",
-    "title": "Otto's Eleven - 2010",
+    "title": "Otto's Eleven",
     "year": 2010,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "genres": [
+      "Komödie"
+    ],
+    "director": "Sven Unterwaldt",
+    "runtime": 92,
+    "overview": "Die Geschichte spielt auf der Insel Spiegeleiland, einem kleinen Stückchen Erde welches von nur fünf Insulanern bewohnt wird. Die ausschließlich aus Männern bestehende Gruppe setzt sich aus Maler Otto, Kabeljaukoch Pit, Fitnessfreak Mike, Modeliebhaber Oskar und IT-Experten Artur zusammen. Die Gruppe entschließt sich zu dem folgenschweren Schritt, mit Hilfe eines Online-Werbe-Videos, die Tourismusbranche auf Spiegeleiland ins Rollen zu bringen. Anstelle eines Urlauberansturms wird die winzige Insel jedoch vom fiesen Casinobesitzer und Kunstsammler Jean du Merzac heimgesucht. Dieser schafft es mit Hilfe eines arglistigen Tricks ein äußerst wertvolles Gemälde aus Ottos Familienbesitz zu ergaunern. Die fünf Freunde entschließen sich zu einer Vergeltungsaktion mit der sie das Kunstwerk wieder zurück erobern wollen. Zusammen mit der Verstärkung von sechs neuen Verbündeten sind Otto’s Eleven somit geboren.",
+    "poster": "assets/posters/e844d0f8740ed33b1a313abb3d8a45a1.jpg"
   },
   {
     "id": "9c6cac9b77b1d61a1c8744556e8fbd95",
@@ -21506,8 +21551,8 @@
     "title": "Players",
     "year": 2024,
     "genres": [
-      "Liebesfilm",
-      "Komödie"
+      "Komödie",
+      "Liebesfilm"
     ],
     "director": "Trish Sie",
     "runtime": 105,
@@ -25813,16 +25858,6 @@
     "runtime": 112,
     "overview": "Nachdem John Ottway die Bohrarbeiter eines großen Ölunternehmens in Alaska erfolgreich geschult hat wie man sich vor wilden Tieren schützt, macht er sich per Flugzeug auf den Rückweg nach Hause. Doch das Flugzeug gerät mitten in einen Schneesturm und es kommt zum Absturz. Gestrandet in der eisigen Tundra machen sich die wenigen Überlebenden auf den Weg Richtung Süden. Dabei kämpfen sie nicht nur gegen Hunger und Kälte, denn auch ein Wolfsrudel, in dessen Jagdgebiet sie gelandet sind, hat längst ihre Fährte aufgenommen. Schnell stellen sie fest, dass sie zusammenarbeiten müssen, um schneller voran zu kommen und der drohenden Gefahr zu entgehen. Um die Teamfähigkeit der Gruppe steht es jedoch nicht besonders gut, so fällt es der heterogenen Gruppe der acht Überlebenden nicht leicht zusammen zu arbeiten. Aber Fehler und Egoismen darf sich bei diesem Kampf um Leben und Tod keiner erlauben, denn das würde die ganze Gruppe in Gefahr bringen.",
     "poster": "assets/posters/a07b5d704cdb553cac05e50fdfa061bc.jpg"
-  },
-  {
-    "id": "291c7b19add048fa5948eaccdd7dee2a",
-    "title": "The Grinch",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": null,
-    "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
   },
   {
     "id": "53db8d69ade8e987d7ff5b2a89417999",
