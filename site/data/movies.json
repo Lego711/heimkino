@@ -17076,9 +17076,9 @@
     "year": null,
     "genres": [],
     "director": "",
-    "runtime": null,
+    "runtime": 0,
     "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "poster": "assets/posters/2009aae6b8c5c71e8bd52af0ff70b2f4.jpg"
   },
   {
     "id": "66c58abe1bf67e774e07fe9c4099653c",
@@ -17086,9 +17086,9 @@
     "year": null,
     "genres": [],
     "director": "",
-    "runtime": null,
+    "runtime": 22,
     "overview": "",
-    "poster": "assets/img/poster-placeholder.svg"
+    "poster": "assets/posters/66c58abe1bf67e774e07fe9c4099653c.jpg"
   },
   {
     "id": "3116e3cfeb4037fff5f1c8169428dd88",
