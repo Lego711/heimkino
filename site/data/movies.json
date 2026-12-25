@@ -17071,46 +17071,6 @@
     "poster": "assets/posters/5f0b7a99de4f49488f98aa603851bec6.jpg"
   },
   {
-    "id": "2009aae6b8c5c71e8bd52af0ff70b2f4",
-    "title": "LEGO NINJAGO Aufstieg der Drachen - Der Wald der Geister - Staffel 2, Folge 9",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": 0,
-    "overview": "",
-    "poster": "assets/posters/2009aae6b8c5c71e8bd52af0ff70b2f4.jpg"
-  },
-  {
-    "id": "66c58abe1bf67e774e07fe9c4099653c",
-    "title": "LEGO NINJAGO Aufstieg der Drachen - Der Wald der Geister - Staffel 2, Folge 9",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": 22,
-    "overview": "",
-    "poster": "assets/posters/66c58abe1bf67e774e07fe9c4099653c.jpg"
-  },
-  {
-    "id": "625c3e5a38ea5b73376ee3c77c04e533",
-    "title": "LEGO NINJAGO Aufstieg der Drachen - Geheimnisse in Wyldness - Staffel 2, Folge 8",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": 22,
-    "overview": "",
-    "poster": "assets/posters/625c3e5a38ea5b73376ee3c77c04e533.jpg"
-  },
-  {
-    "id": "c908b7553c4128a8c00ad226cf8acddc",
-    "title": "LEGO NINJAGO Aufstieg der Drachen - Geheimnisse in Wyldness - Staffel 2, Folge 8",
-    "year": null,
-    "genres": [],
-    "director": "",
-    "runtime": 0,
-    "overview": "",
-    "poster": "assets/posters/c908b7553c4128a8c00ad226cf8acddc.jpg"
-  },
-  {
     "id": "3116e3cfeb4037fff5f1c8169428dd88",
     "title": "LEGO Star Wars Gruselgeschichten",
     "year": 2021,
@@ -17982,6 +17942,19 @@
     "runtime": 113,
     "overview": "Als Anführer der schottischen Streitkräfte kann Macbeth im Mittelalter einen brutalen Triumph nach dem anderen auf dem Schlachtfeld einheimsen. Dabei steigt er stetig in der Gunst seines Königs Duncan. Als er nach einem besonders bedeutenden Sieg von drei geheimnisvollen Frauen jedoch vorhergesagt bekommt, dass er eines Tages König von Schottland wird, und ihn seine machthungrige Frau Lady Macbeth energisch anstachelt, diese Prophezeiung mit allen Mitteln wahr werden zu lassen, ringt sich Macbeth schließlich dazu durch, Duncan zu töten, um selbst auf dem Thron Platz zu nehmen. Begleitet vom wachsenden Misstrauen seines engen Freundes Banquo, scheint Macbeth zunehmend dem Größenwahn zu verfallen. Doch macht er sich dabei auch zahlreiche Feinde, sodass sich schon bald Duncans Sohn Malcolm mit Macbeths größtem Kontrahenten Macduff zusammentut, um den tyrannischen neuen König zu stürzen.",
     "poster": "assets/posters/5df0f830531e4514c38adf0e1eb57524.jpg"
+  },
+  {
+    "id": "072e6ef23926ba6d66e421af4f9a0bba",
+    "title": "Macken – TV-serien på scen",
+    "year": 2019,
+    "genres": [
+      "Komödie",
+      "Musik"
+    ],
+    "director": "Claes Eriksson",
+    "runtime": 22,
+    "overview": "Während Leyla, Schnubbel und Schnitti Elbone bei seiner neuesten Geschäftsidee unterstützen, stehen Dak, Flügler, Aggro und Bubsler vor einer Herausforderung. Sie müssen sich mit einer schelmischen Klau-Klaue auseinandersetzen, die in der Lage ist, ihre Stimmen und Kräfte zu imitieren. Ihr Ziel ist es, die Kontrolle über den Leuchtturm wiederzuerlangen.\n\nMehr Videos und Spiele in der TOGGO App!\n\n\"Dragons - Die jungen Drachenretter\" erzählt die Geschichte der Zwillinge Dak und Leyla, die von Drachen großgezogen wurden und daher eine besondere Verbindung zu diesen Fabelwesen haben. Durch diese einzigartige Beziehung können sie immer wieder Drachen in Not retten und den Bewohner:innen der Stadt Huttsgalor helfen. Gemeinsam mit ihren menschlichen Freund:innen erleben sie spannende Abenteuer und stehen einander bei.\n\n#TOGGO #Dragons",
+    "poster": "assets/posters/072e6ef23926ba6d66e421af4f9a0bba.jpg"
   },
   {
     "id": "83587fac7e7e6d1e628dca486f225ac9",
