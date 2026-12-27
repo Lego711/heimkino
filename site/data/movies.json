@@ -15339,27 +15339,13 @@
     "poster": "assets/posters/55b1a8f48ab09eb54890e08c7b437cb4.jpg"
   },
   {
-    "id": "b18611a4be32737f2be6e8dcb2f4f28c",
-    "title": "James Bond 007 - Leben und sterben lassen",
-    "year": 1973,
-    "genres": [
-      "Abenteuer",
-      "Action",
-      "Thriller"
-    ],
-    "director": "Guy Hamilton",
-    "runtime": 116,
-    "overview": "James Bond soll in New York mysteriöse Mordfälle an mehreren britischen Agenten untersuchen. Doch bald schon gerät er selbst in das Visier des Gangsterbosses Mr. Big.",
-    "poster": "assets/posters/b18611a4be32737f2be6e8dcb2f4f28c.jpg"
-  },
-  {
     "id": "acbe6a1254884d3c7cbeba36273b189e",
     "title": "James Bond 007 - Liebesgrüße aus Moskau",
     "year": 1963,
     "genres": [
-      "Abenteuer",
       "Action",
-      "Thriller"
+      "Thriller",
+      "Abenteuer"
     ],
     "director": "Terence Young",
     "runtime": 115,
@@ -15379,20 +15365,6 @@
     "runtime": 133,
     "overview": "James Bond und sein amerikanischer Kollege Felix Leiter verhaften den Drogenbaron Sanchez. Als diesem die Flucht gelingt, rächt er sich auf furchtbare Weise an Leiter und seiner Frau. Bond kennt nur noch ein Ziel: Rache.",
     "poster": "assets/posters/e2a5330b9228f0f651d52b4f33ee815a.jpg"
-  },
-  {
-    "id": "10a40790f0901799801e0172f6cebd9c",
-    "title": "James Bond 007 - Man lebt nur zweimal",
-    "year": 1967,
-    "genres": [
-      "Abenteuer",
-      "Action",
-      "Thriller"
-    ],
-    "director": "Lewis Gilbert",
-    "runtime": 112,
-    "overview": "Ein mysteriöses Raumschiff entführt eine russische und eine amerikanische Raumkapsel und bringt die Welt an den Rand eines Weltkrieges. James Bond ermittelt in Japan, trifft auf seinen Erzfeind Blofeld und die raffinierte Helga Brandt.",
-    "poster": "assets/posters/10a40790f0901799801e0172f6cebd9c.jpg"
   },
   {
     "id": "4c9dfeaecb2643f1711b3a2dedba6b9b",
